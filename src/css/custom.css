@@ -26,7 +26,12 @@
   --category-title-color: #000000;
 }
 
-
+/* Center images by default in markdown content */
+.markdown img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
